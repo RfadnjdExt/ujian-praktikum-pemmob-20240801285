@@ -1,4 +1,4 @@
-# Ujian Praktikum Pemrograman Mobile - Katalog Buku
+﻿# Ujian Praktikum Pemrograman Mobile - Katalog Buku
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@
 
 ## Ketentuan NIM Ganjil yang Diterapkan
 
-- AppBar: `[NIM] - [Judul]` (`20240801285 - Katalog Buku`)
+- AppBar: `[NIM] - [Judul]` (`20240801285 - Book Catalog`)
 - Layout daftar: ListView
 - Tema utama: Hijau / Teal
 - Bahasa default: Inggris (en)
@@ -71,3 +71,4 @@ flutter pub get
 flutter run
 flutter test
 ```
+
